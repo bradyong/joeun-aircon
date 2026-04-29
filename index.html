@@ -4,37 +4,85 @@
 <meta charset="UTF-8">
 <title>조은바람 시스템에어컨</title>
 <style>
-body { margin:0; font-family: Arial; }
+body { margin:0; font-family: Arial, sans-serif; color:#222; }
 header {
     background:#0d6efd;
     color:white;
-    padding:40px;
+    padding:70px 20px;
     text-align:center;
 }
-section { padding:40px; text-align:center; }
+header h1 { font-size:36px; margin:0 0 20px; }
+header p { font-size:18px; margin:0; }
+
+section { padding:60px 20px; text-align:center; }
+section h2 { font-size:28px; margin-bottom:25px; }
+
+.intro p {
+    line-height:1.8;
+    font-size:17px;
+}
+
 .service-box {
     display:inline-block;
-    width:200px;
+    width:220px;
     margin:10px;
-    padding:20px;
+    padding:25px 15px;
+    border:1px solid #ddd;
+    background:#fafafa;
+    font-size:16px;
+}
+
+.trust {
+    background:#f5f7fb;
+}
+
+.trust-box {
+    display:inline-block;
+    width:240px;
+    margin:10px;
+    padding:25px 15px;
+    background:white;
     border:1px solid #ddd;
 }
+
 form input, form textarea {
-    width:300px;
-    padding:10px;
-    margin:5px;
+    width:320px;
+    max-width:90%;
+    padding:12px;
+    margin:6px;
+    border:1px solid #aaa;
 }
+
+form textarea {
+    height:90px;
+}
+
 button {
-    padding:10px 20px;
+    padding:13px 30px;
     background:#0d6efd;
     color:white;
     border:none;
+    cursor:pointer;
+    font-size:16px;
 }
-footer {
-    background:#333;
+
+.call-btn {
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#198754;
     color:white;
-    padding:20px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+footer {
+    background:#222;
+    color:white;
+    padding:40px 20px;
     text-align:center;
+    line-height:1.8;
 }
 </style>
 </head>
@@ -42,41 +90,75 @@ footer {
 <body>
 
 <header>
-<h1>조은바람 시스템에어컨</h1>
-<p>LG 시스템에어컨 전문 / 설치·교체·이전설치</p>
+    <h1>조은바람 시스템에어컨</h1>
+    <p>LG 시스템에어컨 전문 / 설치 · 교체 · 이전설치</p>
+    <a class="call-btn" href="tel:02-980-7681">📞 전화 상담하기 02-980-7681</a>
 </header>
 
-<section>
-<h2>회사 소개</h2>
-<p>조은바람은 고객 환경에 맞는 최적의 에어컨 솔루션을 제공합니다.<br>
-가정용부터 상업용까지 전문 상담 및 시공을 진행합니다.</p>
+<section class="intro">
+    <h2>회사 소개</h2>
+    <p>
+        조은바람은 고객님의 공간과 환경에 맞는 최적의 에어컨 솔루션을 제공합니다.<br>
+        가정용 시스템에어컨부터 상가, 사무실, 업소용 냉난방까지<br>
+        제품 상담부터 설치까지 꼼꼼하게 도와드립니다.
+    </p>
 </section>
 
 <section>
-<h2>서비스</h2>
+    <h2>서비스 안내</h2>
 
-<div class="service-box">가정용 시스템에어컨</div>
-<div class="service-box">상가/사무실 냉난방</div>
-<div class="service-box">신규 설치</div>
-<div class="service-box">교체 / 이전 설치</div>
+    <div class="service-box">가정용 시스템에어컨</div>
+    <div class="service-box">상가 / 사무실 냉난방</div>
+    <div class="service-box">신규 설치</div>
+    <div class="service-box">교체 / 이전 설치</div>
+</section>
 
+<section class="trust">
+    <h2>조은바람의 장점</h2>
+
+    <div class="trust-box">
+        <h3>빠른 상담</h3>
+        <p>현장 상황에 맞춰 빠르게 상담해드립니다.</p>
+    </div>
+
+    <div class="trust-box">
+        <h3>꼼꼼한 시공</h3>
+        <p>배관, 배수, 실외기 위치까지 꼼꼼하게 확인합니다.</p>
+    </div>
+
+    <div class="trust-box">
+        <h3>합리적인 견적</h3>
+        <p>필요한 제품과 공사 범위를 기준으로 안내드립니다.</p>
+    </div>
 </section>
 
 <section>
-<h2>견적 문의</h2>
+    <h2>견적 문의</h2>
 
-<form>
-<input type="text" placeholder="이름"><br>
-<input type="text" placeholder="연락처"><br>
-<input type="text" placeholder="설치 지역"><br>
-<textarea placeholder="평수 / 설치 환경"></textarea><br>
-<button type="submit">상담 요청하기</button>
-</form>
+    <form>
+        <input type="text" placeholder="이름"><br>
+        <input type="text" placeholder="연락처"><br>
+        <input type="text" placeholder="설치 지역"><br>
+        <textarea placeholder="평수 / 설치 환경 / 문의 내용"></textarea><br>
+        <button type="submit">상담 요청하기</button>
+    </form>
 
+    <p style="margin-top:20px;">
+        빠른 상담은 아래 번호로 연락주세요.
+    </p>
+    <a class="call-btn" href="tel:02-980-7681">📞 02-980-7681</a>
 </section>
 
 <footer>
-<p>조은바람 시스템에어컨 | 빠른 상담 가능</p>
+    <h3>상담 문의</h3>
+    <p><b>전화번호:</b> 02-980-7681</p>
+    <p><b>시공 지역:</b> 서울 · 경기 · 수도권 상담 가능</p>
+    <p><b>상담 시간:</b> 09:00 ~ 20:00</p>
+
+    <p style="color:#ccc; font-size:14px;">
+        조은바람 시스템에어컨<br>
+        빠르고 정확한 상담 도와드립니다.
+    </p>
 </footer>
 
 </body>
