@@ -2,27 +2,82 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>조은바람 에어컨</title>
+<title>조은바람 시스템에어컨</title>
 <style>
-body { font-family: Arial; text-align:center; background:#f5f5f5; }
-.container { margin-top:50px; }
-input, textarea { width:300px; padding:10px; margin:5px; }
-button { padding:10px 20px; background:#007bff; color:white; border:none; cursor:pointer; }
+body { margin:0; font-family: Arial; }
+header {
+    background:#0d6efd;
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+section { padding:40px; text-align:center; }
+.service-box {
+    display:inline-block;
+    width:200px;
+    margin:10px;
+    padding:20px;
+    border:1px solid #ddd;
+}
+form input, form textarea {
+    width:300px;
+    padding:10px;
+    margin:5px;
+}
+button {
+    padding:10px 20px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+}
+footer {
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
 </style>
 </head>
 
 <body>
-<div class="container">
+
+<header>
 <h1>조은바람 시스템에어컨</h1>
-<p>빠른 견적 상담 가능합니다</p>
+<p>LG 시스템에어컨 전문 / 설치·교체·이전설치</p>
+</header>
+
+<section>
+<h2>회사 소개</h2>
+<p>조은바람은 고객 환경에 맞는 최적의 에어컨 솔루션을 제공합니다.<br>
+가정용부터 상업용까지 전문 상담 및 시공을 진행합니다.</p>
+</section>
+
+<section>
+<h2>서비스</h2>
+
+<div class="service-box">가정용 시스템에어컨</div>
+<div class="service-box">상가/사무실 냉난방</div>
+<div class="service-box">신규 설치</div>
+<div class="service-box">교체 / 이전 설치</div>
+
+</section>
+
+<section>
+<h2>견적 문의</h2>
 
 <form>
 <input type="text" placeholder="이름"><br>
 <input type="text" placeholder="연락처"><br>
-<textarea placeholder="설치 장소 / 평수"></textarea><br>
-<button type="submit">견적 문의하기</button>
+<input type="text" placeholder="설치 지역"><br>
+<textarea placeholder="평수 / 설치 환경"></textarea><br>
+<button type="submit">상담 요청하기</button>
 </form>
 
-</div>
+</section>
+
+<footer>
+<p>조은바람 시스템에어컨 | 빠른 상담 가능</p>
+</footer>
+
 </body>
 </html>
